@@ -1,5 +1,7 @@
 # `vuro-wgsl-verify`
 
+[![CI](https://github.com/weiyangzen/vuro-wgsl-verify/actions/workflows/ci.yml/badge.svg)](https://github.com/weiyangzen/vuro-wgsl-verify/actions/workflows/ci.yml)
+
 **Zero-dependency deterministic Wasm32 & WebGPU WGSL compute shader static verifier CLI (`Apache-2.0 OR MIT`)**, powered by locked stable **Open-Vuro `v1.5.0`** ([vurolang.com](https://vurolang.com)).
 
 - **Entity**: **ZENKIT PTE. LTD.** (Zenkit AI)
