@@ -1,0 +1,37 @@
+{
+  "proposal_id": "VURO-WGSL-VERIFY-2026-M0",
+  "target_tracks": [
+    "Ethereum Foundation ESP Wishlist (Rust/WASM/WebGPU Client Verification & Prover Safety)",
+    "Solana Foundation Grants (Rust Verification Tooling & Deterministic Builds)",
+    "Polkadot OpenGov (Rust/WASM Runtime Determinism Auditing)"
+  ],
+  "license": "Apache-2.0 OR MIT",
+  "currency": "USD_CENTS",
+  "total_budget_cents": 3000000,
+  "milestones": [
+    {
+      "id": "M1",
+      "title": "Wasm32 Core 2.0 Full Section/Determinism Auditor & WGSL Uniformity/Barrier CFG Pass",
+      "duration_weeks": 3,
+      "payable_cents": 1000000,
+      "oracle_cmd": "bash verify/gates/gate_p2_core.sh",
+      "deliverables": ["Open commit + tag", "0 external crates", "100% green GitHub Actions CI", "English CLI docs"]
+    },
+    {
+      "id": "M2",
+      "title": "Cross-Backend Differential Bench Suite (Vuro v1.5 C11 vs Rust/naga/wasm-tools) & 1M Fuzz Corpus",
+      "duration_weeks": 3,
+      "payable_cents": 1200000,
+      "oracle_cmd": "bash verify/gates/gate_p2_cli.sh",
+      "deliverables": ["30-pair ABBA bootstrap report", "1M fuzz corpus + minimized regressions", "Multi-platform darwin/linux static binaries"]
+    },
+    {
+      "id": "M3",
+      "title": "Hermetic Reproducible Releases, SBOM Attestations & 2-3 Downstream Open-Source Integration PRs",
+      "duration_weeks": 2,
+      "payable_cents": 800000,
+      "oracle_cmd": "bash verify/gates/gate_p2_proposal.sh && bash verify/gates/gate_stack_all.sh",
+      "deliverables": ["3x bit-identical cross-platform releases", "2-3 minimal integration PRs submitted (tracked transparently as proposed/merged)"]
+    }
+  ]
+}

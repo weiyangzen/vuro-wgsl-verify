@@ -1,0 +1,24 @@
+name: CI (vuro-wgsl-verify)
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.26'
+      - name: Verify Rust + Open-Vuro v1.5 Core & 30-Pair ABBA Bench
+        env:
+          RUSTFLAGS: "-D warnings"
+        run: |
+          cargo test --release --manifest-path core/Cargo.toml
+          cargo run --release --manifest-path core/Cargo.toml -- verify-wasm vuro/generated/verifier_kernels.wasm
+          cargo run --release --manifest-path core/Cargo.toml -- verify-wgsl vuro/generated/verifier_kernels.wgsl
+          cargo run --release --manifest-path core/Cargo.toml -- bench
+      - name: Verify Go 1.26 Race Tests & 3x Bit-Identical Reproducible Builds
+        run: bash verify/gates/gate_p2_cli.sh
