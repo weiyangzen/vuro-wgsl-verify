@@ -2,11 +2,11 @@
 
 [![CI](https://github.com/weiyangzen/vuro-wgsl-verify/actions/workflows/ci.yml/badge.svg)](https://github.com/weiyangzen/vuro-wgsl-verify/actions/workflows/ci.yml)
 
-**Zero-dependency deterministic Wasm32 & WebGPU WGSL compute shader static verifier CLI (`Apache-2.0 OR MIT`)**, powered by locked stable **Open-Vuro `v1.5.0`** ([vurolang.com](https://vurolang.com)).
+**Zero-dependency deterministic Wasm32 & WebGPU WGSL compute shader static verifier CLI (`Apache-2.0 OR MIT` + No Claude)**, powered by locked stable **Open-Vuro `v1.5.0`** ([vurolang.com](https://vurolang.com)).
 
 - **Entity**: **ZENKIT PTE. LTD.** (Zenkit AI)
 - **Maintainer / Contact**: `frank.wang04@gmail.com` · GitHub: [@weiyangzen](https://github.com/weiyangzen)
-- **License**: Dual `Apache-2.0 OR MIT` · **0 external crates.io crates** · **0 external Go modules** · **0 proprietary dependencies**
+- **License**: Dual `Apache-2.0 OR MIT` + No Claude (`LicenseRef-Apache-2.0-OR-MIT-No-Claude`) · **0 external crates.io crates** · **0 external Go modules** · **0 proprietary dependencies**
 
 ---
 
@@ -84,8 +84,8 @@ cargo run --release --manifest-path core/Cargo.toml -- bench
 
 - **Organization**: **ZENKIT PTE. LTD.** (Zenkit AI)
 - **Contact**: `frank.wang04@gmail.com` · GitHub: `https://github.com/weiyangzen`
-- **Track Record**: Author of **Vuro** ([vurolang.com](https://vurolang.com)), an Apache-2.0 Ring-0 compiled language (`v1.5.0`) emitting ISO C11, Wasm32, and WebGPU WGSL; CEO of Zenkit AI; 6-year second-largest shareholder of a commercial audio/video production studio.
+- **Track Record**: Author of **Vuro** ([vurolang.com](https://vurolang.com)), an Apache-2.0 + No Claude Ring-0 compiled language (`v1.5.0`) emitting ISO C11, Wasm32, and WebGPU WGSL; CEO of Zenkit AI; 6-year second-largest shareholder of a commercial audio/video production studio.
 
 ## License
 
-Dual-licensed under **Apache-2.0 OR MIT** (`LICENSE`).
+Dual-licensed under **Apache-2.0 OR MIT + No Claude Exclusion** (`LicenseRef-Apache-2.0-OR-MIT-No-Claude`, see [`LICENSE`](LICENSE)). Excludes Anthropic, Claude, and Claude Code.
